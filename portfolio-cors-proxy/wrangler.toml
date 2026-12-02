@@ -3,7 +3,7 @@ main = "src/index.ts"
 compatibility_date = "2026-09-08"
 
 [vars]
-ALLOWED_ORIGINS = "https://venaki.github.io,https://portfolio-app-venaki-ed7b4.web.app,https://portfolio-app-venaki-ed7b4.firebaseapp.com,http://localhost:8080"
+ALLOWED_ORIGINS = "https://venaki.github.io,https://portfolio-app-venaki-ed7b4.web.app,https://portfolio-app-venaki-ed7b4.firebaseapp.com,http://localhost:8080,https://naeun-fridge-venaki.web.app,https://naeun-fridge-venaki.firebaseapp.com"
 FIREBASE_PROJECT_ID = "portfolio-app-venaki-ed7b4"
 
 [[durable_objects.bindings]]
